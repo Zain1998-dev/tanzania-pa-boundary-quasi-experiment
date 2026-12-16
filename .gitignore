@@ -1,0 +1,15 @@
+# Large rasters and source downloads (obtain from providers; see docs/DATA_SOURCES.md)
+*.tif
+*.tiff
+*.hdf
+*.nc
+data/raw/
+wdpa*/
+worldcover*/
+
+# Local outputs
+results/
+__pycache__/
+*.pyc
+.Rhistory
+.RData

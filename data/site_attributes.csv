@@ -1,0 +1,433 @@
+site_pid,site_name,designation,desig_type,iucn_cat,status,status_yr,gis_area_km2,clean_primary,strict
+916,Serengeti National Park,National Park,National,II,Designated,1951,13067.505178,True,True
+917,Ruaha National Park,National Park,National,II,Designated,1964,20152.306703,True,True
+919,Mikumi National Park,National Park,National,II,Designated,1964,3352.568633,True,True
+920,Tarangire National Park,National Park,National,II,Designated,1970,2843.444626,True,True
+921,Katavi National Park,National Park,National,II,Designated,1974,4206.919254,True,True
+922,Kilimanjaro National Park,National Park,National,II,Designated,1973,1713.782982,True,True
+923,Rubondo Island National Park,National Park,National,II,Designated,1977,480.108597,True,True
+925,Arusha National Park,National Park,National,II,Designated,1960,343.66371,True,True
+1399,Selous G.R,Game Reserve,National,IV,Designated,1905,41309.335464,True,False
+1402,Mkomazi National Park,National Park,National,IV,Designated,1951,3282.290232,True,True
+2010,Ngorongoro Conservation Area,World Heritage Site (natural or mixed),International,Not Applicable,Inscribed,1979,8271.341547,False,False
+2575,Serengeti National Park,World Heritage Site (natural or mixed),International,Not Applicable,Inscribed,1981,13035.963894,False,False
+5005,Selous Game Reserve,World Heritage Site (natural or mixed),International,Not Applicable,Inscribed,1982,47214.80708,False,False
+7438,Rungwa River G.C.A.,Game Reserve,National,IV,Designated,1951,3321.012927,True,False
+7505,Moyowosi G.R (N),Game Reserve,National,IV,Designated,1969,11381.954984,True,False
+7883,Kizigo G.R. (C),Game Reserve,National,IV,Designated,1972,5071.358714,True,False
+31595,Grumeti G.R.,Game Reserve,National,Not Reported,Designated,1993,489.871464,True,False
+31762,Msitu Mkuu,Forest Reserve,National,Not Reported,Designated,0,1.852629,True,False
+31765,Ngarambe-Tapika WMA,Wildlife Management Area,National,Not Reported,Designated,2006,833.247672,True,False
+31766,Mohoro River,Forest Reserve,National,Not Reported,Designated,1966,3.143283,True,False
+32781,Lolkisale GCA,Game controlled area,National,VI,Designated,1974,1078.873401,True,False
+32788,Mlele GCA,Game controlled area,National,VI,Designated,1974,3544.531295,True,False
+32811,Ikorongo G.R.,Game Reserve,National,Not Reported,Designated,1993,639.487623,True,False
+39934,Iringa,Forest Reserve,National,Not Reported,Designated,1953,5.918126,True,False
+39975,Lushoto,Forest Reserve,National,Not Reported,Designated,1950,0.111654,True,False
+220068,Malagarasi-Muyovozi Wetlands,Wetland of International Importance (Ramsar Site),International,Not Reported,Designated,2000,36813.804298,False,False
+301359,Rushwezi,Forest Reserve,National,Not Reported,Designated,1958,1.678028,True,False
+301361,Kingongoro,Forest Reserve,National,Not Reported,Designated,1957,0.582068,True,False
+301377,Maisome,Forest Reserve,National,Not Reported,Designated,0,124.141263,True,False
+301381,Ruande,Forest Reserve,National,Not Reported,Designated,1956,153.999108,True,False
+301385,Geita,Forest Reserve,National,Not Reported,Designated,1953,505.897787,True,False
+301392,Mienze,Forest Reserve,National,Not Reported,Designated,1956,93.19757,True,False
+301398,Mamani,Forest Reserve,National,Not Reported,Designated,1958,7.460724,True,False
+301399,Mhalo,Forest Reserve,National,Not Reported,Designated,1956,10.076429,True,False
+301400,Sisu,Forest Reserve,National,Not Reported,Designated,1958,9.9434,True,False
+301401,Ilongafipa,Forest Reserve,National,Not Reported,Designated,1958,14.308962,True,False
+301408,Lubaga,Forest Reserve,National,Not Reported,Designated,0,4.384213,True,False
+301411,Kahe I,Forest Reserve,National,Not Reported,Designated,0,5.934523,True,False
+301414,Mwantini Hill,Forest Reserve,National,Not Reported,Designated,1951,40.003529,True,False
+301416,Nindo,Forest Reserve,National,Not Reported,Designated,1958,271.395712,True,False
+301422,Hassama Hill,Forest Reserve,National,Not Reported,Designated,1934,48.684509,True,False
+301423,Mpunze,Forest Reserve,National,Not Reported,Designated,1958,34.713583,True,False
+301425,Nou,Forest Reserve,National,Not Reported,Designated,1933,303.168533,True,False
+301427,Ukune,Forest Reserve,National,Not Reported,Designated,1958,110.862748,True,False
+301430,Ushetu Ubagwe,Forest Reserve,National,Not Reported,Designated,1958,308.786816,True,False
+301431,Chambogo,Forest Reserve,National,IV,Designated,1958,54.930001,True,False
+301432,Minja,Forest Reserve,National,IV,Designated,1955,5.302488,True,False
+301434,Karitu,Forest Reserve,National,Not Reported,Designated,1958,280.590701,True,False
+301436,Chongweni,Forest Reserve,National,Not Reported,Designated,1957,1.014326,True,False
+301437,Gonja,Forest Reserve,National,Not Reported,Designated,1960,0.937664,True,False
+301438,Igombe River,Forest Reserve,National,Not Reported,Designated,1958,2591.886334,True,False
+301439,Kagongho,Forest Reserve,National,Not Reported,Designated,1952,40.721387,True,False
+301440,Kankoma,Forest Reserve,National,Not Reported,Designated,1957,0.711307,True,False
+301442,Shagayu,Forest Reserve,National,IV,Designated,0,79.950164,True,False
+301443,Ngukumo,Forest Reserve,National,Not Reported,Designated,1956,11.971937,True,False
+301444,Bagai,Forest Reserve,National,IV,Designated,1955,3.159696,True,False
+301445,Unyambiu North,Forest Reserve,National,Not Reported,Designated,0,291.115451,True,False
+301447,Mwanhala,Forest Reserve,National,Not Reported,Designated,1958,30.787699,True,False
+301451,Ulyankulu,Forest Reserve,National,Not Reported,Designated,1962,2446.931097,True,False
+301462,Bombo West,Forest Reserve,National,VI,Designated,0,36.483502,True,False
+301463,Kwembago,Forest Reserve,National,Not Reported,Designated,1957,0.051539,True,False
+301465,Kisima Gonja,Forest Reserve,National,IV,Designated,1961,15.717828,True,False
+301466,Kitivo South,Forest Reserve,National,Not Reported,Designated,1957,0.375801,True,False
+301469,Mtai,Forest Reserve,National,IV,Designated,1967,31.680706,True,False
+301471,Uyui - Kigwa,Forest Reserve,National,Not Reported,Designated,1958,1424.566121,True,False
+301472,Puge South,Forest Reserve,National,Not Reported,Designated,1956,25.971773,True,False
+301475,Ndekemai,Forest Reserve,National,IV,Designated,0,15.044227,True,False
+301476,Bamba Ridge,Forest Reserve,National,IV,Designated,1958,11.341539,True,False
+301480,Sengoma,Forest Reserve,National,IV,Designated,1955,13.41398,True,False
+301481,Simbo,Forest Reserve,National,Not Reported,Designated,1957,12.206867,True,False
+301484,Manga,Forest Reserve,National,IV,Designated,1955,16.608626,True,False
+301485,Songa,Forest Reserve,National,Not Reported,Designated,1954,371.976278,True,False
+301493,Uvinza,Forest Reserve,National,Not Reported,Designated,1954,164.433912,True,False
+301497,Goweko,Forest Reserve,National,Not Reported,Designated,1963,416.252275,True,False
+301503,Mkongo,Forest Reserve,National,Not Reported,Designated,1959,5.541633,True,False
+301504,Handeni Hill,Forest Reserve,National,Not Reported,Designated,1960,5.585119,True,False
+301507,Kungwe Bay,Forest Reserve,National,Not Reported,Designated,1953,56.13281,True,False
+301512,Kilindi,Forest Reserve,National,IV,Designated,1969,53.582593,True,False
+301516,Ugunda,Forest Reserve,National,Not Reported,Designated,1957,1541.857106,True,False
+301517,Pumula,Forest Reserve,National,VI,Designated,1954,11.527952,True,False
+301519,Ugalla River,Forest Reserve,National,Not Reported,Designated,1958,3890.305173,True,False
+301521,Rudewa South,Forest Reserve,National,Not Reported,Designated,0,5.769258,True,False
+301522,Mkuli Exten.,Forest Reserve,National,Not Reported,Designated,1958,31.434845,True,False
+301526,Kiriguru,Forest Reserve,National,Not Reported,Designated,0,2.929626,True,False
+301528,Kanga,Forest Reserve,National,Ib,Designated,1954,71.366334,True,True
+301531,Kigongkwe,Forest Reserve,National,Not Reported,Designated,1946,45.057128,True,False
+301534,Lusungulu,Forest Reserve,National,Not Reported,Designated,1958,22.215651,True,False
+301543,Nyonga,Forest Reserve,National,Not Reported,Designated,1954,5800.56565,True,False
+301544,Gwami,Forest Reserve,National,Not Reported,Designated,1958,58.093712,True,False
+301546,Mbogo,Forest Reserve,National,Not Reported,Designated,0,1.194808,True,False
+301549,Mlali,Forest Reserve,National,Not Reported,Designated,1954,64.487547,True,False
+301550,Milindo,Forest Reserve,National,Not Reported,Designated,1950,30.665203,True,False
+301551,Mulele Hills,Forest Reserve,National,Not Reported,Designated,0,856.292885,True,False
+301553,Mamiwa Kisara South,Forest Reserve,National,IV,Designated,1951,70.507377,True,False
+301554,Morogoro Fuel,Forest Reserve,National,Not Reported,Designated,1953,113.641606,True,False
+301557,Kitulanghalo,Forest Reserve,National,IV,Designated,1955,44.925712,True,False
+301558,Ukanga,Forest Reserve,National,Not Reported,Designated,0,1123.389714,True,False
+301560,Nguru ya Ndege,Forest Reserve,National,Not Reported,Designated,1962,24.760746,True,False
+301561,Dindili,Forest Reserve,National,IV,Designated,1953,10.416243,True,False
+301563,Mindu,Forest Reserve,National,Not Reported,Designated,1954,13.7362,True,False
+301565,Mkungwe,Forest Reserve,National,Not Reported,Designated,1954,55.3284,True,False
+301574,Mkulazi,Forest Reserve,National,Not Reported,Designated,1955,657.449687,True,False
+301577,Ukwiva,Forest Reserve,National,IV,Designated,1954,356.032758,True,False
+301579,Vigoza,Forest Reserve,National,Not Reported,Designated,0,0.4771,True,False
+301582,Muipa,Forest Reserve,National,Not Reported,Designated,1958,1427.957557,True,False
+301584,Shinkurufumi,Forest Reserve,National,VI,Designated,1948,3.025639,True,False
+301585,Mangalisa,Forest Reserve,National,IV,Designated,1951,58.583764,True,False
+301588,Pala Mountains,Forest Reserve,National,IV,Designated,1961,107.636868,True,False
+301589,Lukwati,Forest Reserve,National,Not Reported,Designated,1958,2155.64025,True,False
+301593,Kitapilimwa,Forest Reserve,National,Not Reported,Designated,1952,58.409911,True,False
+301594,Kipembawe,Forest Reserve,National,Not Reported,Designated,1941,29.91041,True,False
+301595,Ruhoi River,Forest Reserve,National,Not Reported,Designated,1962,794.283869,True,False
+301601,Kisinga Lugaro,Forest Reserve,National,IV,Designated,0,177.448372,True,False
+301602,Mtanza,Forest Reserve,National,Not Reported,Designated,1947,40.281871,True,False
+301613,Nyaganje,Forest Reserve,National,IV,Designated,1958,160.473087,True,False
+301614,Kalangai,Forest Reserve,National,Not Reported,Designated,0,23.644612,True,False
+301615,Katundu,Forest Reserve,National,Not Reported,Designated,1966,45.989395,True,False
+301617,Lupa North,Forest Reserve,National,Not Reported,Designated,1941,20.31422,True,False
+301618,Ihanga,Forest Reserve,National,VI,Designated,0,35.729732,True,False
+301625,Ilamba,Forest Reserve,National,Not Reported,Designated,1961,49.242564,True,False
+301626,Sao Hill,Forest Reserve,National,Not Reported,Designated,1962,507.503427,True,False
+301627,Namakutwa/Namade,Forest Reserve,National,Not Reported,Designated,0,46.886195,True,False
+301632,Ivuna North,Forest Reserve,National,Not Reported,Designated,1961,76.000661,True,False
+301636,Ivuna South,Forest Reserve,National,Not Reported,Designated,1961,22.396165,True,False
+301638,Mufindi Scarp,Forest Reserve,National,Ib,Designated,1954,174.692596,True,True
+301640,Mahenge Scarp,Forest Reserve,National,IV,Designated,1954,7.175734,True,False
+301645,Myoe,Forest Reserve,National,Not Reported,Designated,1954,1.200252,True,False
+301646,Mselezi,Forest Reserve,National,Not Reported,Designated,1954,3.972464,True,False
+301648,Irungu,Forest Reserve,National,Not Reported,Designated,1958,16.641524,True,False
+301651,Chimala Scarp,Forest Reserve,National,Not Reported,Designated,1960,180.781762,True,False
+301653,Mangroves-Kilwa,Forest Reserve,National,Not Reported,Designated,1942,415.882263,True,False
+301654,Mhulu,Forest Reserve,National,Not Reported,Designated,1954,8.032188,True,False
+301656,Masagati,Forest Reserve,National,Not Reported,Designated,1955,16.804345,True,False
+301661,Kipengere Range,Forest Reserve,National,Not Reported,Designated,1958,351.154127,True,False
+301682,Nyera/Kiperere,Forest Reserve,National,Not Reported,Designated,1956,1064.546322,True,False
+301683,Mafifi,Forest Reserve,National,Not Reported,Designated,1958,0.413437,True,False
+301687,Ndimba,Forest Reserve,National,Not Reported,Designated,1957,29.675328,True,False
+301692,Ruawa,Forest Reserve,National,Not Reported,Designated,0,30.136703,True,False
+301693,Matapwa,Forest Reserve,National,Not Reported,Designated,1956,337.392409,True,False
+301704,Gumbiro,Forest Reserve,National,Not Reported,Designated,1959,2.8193,True,False
+301706,Songea Fuel,Forest Reserve,National,Not Reported,Designated,1956,52.738979,True,False
+301714,Namikupa,Forest Reserve,National,Not Reported,Designated,1962,30.139477,True,False
+301716,Mahuta,Forest Reserve,National,Not Reported,Designated,1961,14.172485,True,False
+301718,Liwili/Kiteza/Lwekea,Forest Reserve,National,Not Reported,Designated,0,8.735192,True,False
+301720,Ndechela,Forest Reserve,National,Not Reported,Designated,1958,68.733353,True,False
+301721,Lwenza,Forest Reserve,National,Not Reported,Designated,0,35.361586,True,False
+303339,Lunda Nkwambi GCA,Game controlled area,National,Not Reported,Designated,0,1058.933964,True,False
+303343,Nyantakara,Forest Reserve,National,Not Reported,Designated,1957,291.120646,True,False
+303344,Uyovu,Forest Reserve,National,Not Reported,Designated,1958,188.735476,True,False
+303346,Runzewe,Forest Reserve,National,Not Reported,Designated,1958,280.16207,True,False
+303349,North Makere,Forest Reserve,National,Not Reported,Designated,0,114.581347,True,False
+303350,Ufiome,Forest Reserve,National,Not Reported,Designated,1970,53.995659,True,False
+303353,Bereku,Forest Reserve,National,Not Reported,Designated,1941,52.55366,True,False
+303368,Lugufu,Forest Reserve,National,Not Reported,Designated,1954,92.944769,True,False
+303370,Mbuga ya Goima,Forest Reserve,National,Not Reported,Designated,0,67.821999,True,False
+303380,Nyumburuni,Forest Reserve,National,Not Reported,Designated,1961,45.490298,True,False
+303383,Kiwengoma,Forest Reserve,National,Not Reported,Designated,0,35.918349,True,False
+303391,Makonde Scarp II,Forest Reserve,National,Not Reported,Designated,1998,50.342077,True,False
+303394,Kiav Island,Forest Reserve,National,Not Reported,Designated,1959,0.409061,True,False
+303396,Tarime,Forest Reserve,National,Not Reported,Designated,1958,0.841393,True,False
+303398,Mugaberi,Forest Reserve,National,Not Reported,Designated,1958,0.191143,True,False
+303402,Kyanyari,Forest Reserve,National,Not Reported,Designated,1990,28.84357,True,False
+303411,Sima,Forest Reserve,National,Not Reported,Designated,1956,15.572425,True,False
+303425,Burko,Forest Reserve,National,Not Reported,Designated,1955,5.39799,True,False
+303429,Kiutu,Forest Reserve,National,Not Reported,Designated,1958,0.095257,True,False
+303430,Rau,Forest Reserve,National,Not Reported,Designated,1951,15.273842,True,False
+303434,Buyange,Forest Reserve,National,Not Reported,Designated,1958,4.593294,True,False
+303435,Manongho Hill,Forest Reserve,National,Not Reported,Designated,1958,3.803544,True,False
+303438,Buyonga,Forest Reserve,National,Not Reported,Designated,0,0.404553,True,False
+303442,Ukamba,Forest Reserve,National,Not Reported,Designated,1958,30.152332,True,False
+303443,Koko Hill,Forest Reserve,National,Ib,Designated,1957,0.988437,True,True
+303446,Itobo Dam,Forest Reserve,National,Not Reported,Designated,1961,1.290889,True,False
+303455,Mzashai,Forest Reserve,National,Not Reported,Designated,1957,0.520216,True,False
+303456,Kwekanda,Forest Reserve,National,Not Reported,Designated,1969,1.231704,True,False
+303457,Manka,Forest Reserve,National,Not Reported,Designated,1969,1.452661,True,False
+303461,Kome,Forest Reserve,National,Not Reported,Designated,1971,32.207335,True,False
+303463,Kitivo North,Forest Reserve,National,Not Reported,Designated,1957,0.690508,True,False
+303465,Bombo East I,Forest Reserve,National,VI,Designated,0,12.091805,True,False
+303473,Mpagalalu,Forest Reserve,National,Not Reported,Designated,0,1.347728,True,False
+303475,Kambai,Forest Reserve,National,VI,Designated,1994,9.791481,True,False
+303489,Bondo,Forest Reserve,National,Not Reported,Designated,1988,28.544375,True,False
+303494,Kwangola,Forest Reserve,National,Not Reported,Designated,1957,7.349069,True,False
+303497,Vikonje,Forest Reserve,National,Not Reported,Designated,1989,2.496811,True,False
+303499,Mabundi Mtwange,Forest Reserve,National,Not Reported,Designated,0,1.375077,True,False
+303501,Disalasala,Forest Reserve,National,Not Reported,Designated,1968,0.428945,True,False
+303504,Pongwe,Forest Reserve,National,Not Reported,Designated,1951,5.241247,True,False
+303505,Kabungu,Forest Reserve,National,Not Reported,Designated,1951,2.006978,True,False
+303506,Uponera,Forest Reserve,National,Not Reported,Designated,1962,3.423132,True,False
+303509,Ikwamba,Forest Reserve,National,Ib,Designated,1962,8.690444,True,True
+303514,Sasajila,Forest Reserve,National,Not Reported,Designated,1989,12.576359,True,False
+303520,Kilengwe,Forest Reserve,National,Not Reported,Designated,1964,9.739903,True,False
+303521,Chala Hills,Forest Reserve,National,Not Reported,Designated,0,31.58204,True,False
+303522,Kingoma,Forest Reserve,National,Not Reported,Designated,0,13.88953,True,False
+303525,Ngulakula,Forest Reserve,National,Not Reported,Designated,1958,22.706667,True,False
+303527,Kipo,Forest Reserve,National,Not Reported,Designated,0,11.976211,True,False
+303528,Muva/Sumbawanga Plantation,Forest Reserve,National,Not Reported,Designated,0,1.208722,True,False
+303529,Rupiage,Forest Reserve,National,Not Reported,Designated,1934,24.116178,True,False
+303531,Dabaga New,Forest Reserve,National,IV,Designated,0,37.417537,True,False
+303539,Irunda,Forest Reserve,National,Not Reported,Designated,1958,3.900672,True,False
+303540,Kalambo falls,Forest Reserve,National,Not Reported,Designated,1957,5.590704,True,False
+303544,Mufindi Tea Estate Land,Forest Reserve,National,Not Reported,Designated,0,356.26283,True,False
+303569,Ngalijembe,Forest Reserve,National,Not Reported,Designated,1956,3.194299,True,False
+303573,Nandimba,Forest Reserve,National,Not Reported,Designated,1958,12.472873,True,False
+303575,Chitoa,Forest Reserve,National,Not Reported,Designated,0,20.532972,True,False
+303578,Ziwani,Forest Reserve,National,Not Reported,Designated,1961,6.415147,True,False
+303581,Chilangala,Forest Reserve,National,Not Reported,Designated,1963,18.114447,True,False
+303582,Kambona,Forest Reserve,National,Not Reported,Designated,1964,1.107817,True,False
+303583,Makonde Scarp I,Forest Reserve,National,Not Reported,Designated,1998,37.847017,True,False
+303585,Nagaga,Forest Reserve,National,Not Reported,Designated,1956,16.342305,True,False
+303589,Ndukunduku,Forest Reserve,National,Not Reported,Proposed,0,27.206661,True,False
+303594,Mpala,Forest Reserve,National,Not Reported,Designated,1955,0.716744,True,False
+303595,Nguluka,Forest Reserve,National,Not Reported,Designated,1939,0.601331,True,False
+303598,Idunda,Forest Reserve,National,Not Reported,Designated,1958,0.869899,True,False
+303600,Ilonganjaula,Forest Reserve,National,Not Reported,Designated,1958,0.561908,True,False
+303860,Mkundi,Forest Reserve,National,Not Reported,Designated,0,7.43129,True,False
+350003,Kitulo National Park,National Park,National,Not Reported,Designated,2005,464.73582,True,True
+350009,Baga I (Mzinga),Forest Reserve,National,IV,Designated,1963,35.704967,True,False
+350014,Tongwe,Forest Reserve,National,Not Reported,Designated,1956,13.577928,True,False
+350015,Nguru North,Forest Reserve,National,IV,Designated,1934,140.043419,True,False
+350016,Derema,Forest Reserve,National,Not Reported,Designated,1934,39.950873,True,False
+350027,Loasi river,Forest Reserve,National,Not Reported,Designated,1957,352.534499,True,False
+350029,Mohoro,Forest Reserve,National,Not Reported,Designated,1963,18.926555,True,False
+350031,Mkangala,Forest Reserve,National,Not Reported,Designated,1968,14.768041,True,False
+350034,Mtandi,Forest Reserve,National,Not Reported,Designated,0,15.12273,True,False
+351702,Mlungui,Forest Reserve,National,VI,Designated,0,1.874748,True,False
+351704,Semdoe/Msige,Forest Reserve,National,IV,Designated,1998,9.869493,True,False
+351705,Mlinga,Forest Reserve,National,Ib,Designated,1996,8.395411,True,True
+351706,Magoroto,Forest Reserve,National,IV,Designated,1998,11.210308,True,False
+351707,Kichi Hills,Forest Reserve,National,Not Reported,Designated,0,145.0622,True,False
+352222,Ikona WMA,Wildlife Management Area,National,Not Reported,Designated,2007,665.720313,True,False
+352228,Wami Mbiki WMA,Wildlife Management Area,National,Not Reported,Designated,2007,2353.848468,True,False
+352700,Lukwika-Lumesule G.R.,Game Reserve,National,Not Reported,Designated,0,402.765197,True,False
+352701,Msanjesi GR/Kipitimbi/Lionja FR,Game Reserve,National,Not Reported,Designated,0,405.682628,True,False
+352709,Liparamba G.R,Game Reserve,National,Not Reported,Designated,0,604.314706,True,False
+354039,Forest Reserve Name Unknown No. 2,Forest Reserve,National,Not Reported,Designated,0,0.390091,True,False
+354042,Mdando,Forest Reserve,National,Not Reported,Designated,1941,43.583875,True,False
+354044,Kamwalla I,Forest Reserve,National,IV,Designated,0,1.208914,True,False
+354045,Kamwalla II,Forest Reserve,National,IV,Designated,0,3.065303,True,False
+354046,Kiverenge,Forest Reserve,National,IV,Designated,1958,18.899401,True,False
+478263,Mamboto,Forest Reserve,National,Not Reported,Designated,1962,3.131177,True,False
+478264,Mamboto,Forest Reserve,National,Not Reported,Designated,1962,1.770347,True,False
+900623,Lake Natron Basin,Wetland of International Importance (Ramsar Site),International,Not Reported,Designated,2001,2238.691751,False,False
+902412,Rufiji-Mafia-Kilwa,Wetland of International Importance (Ramsar Site),International,Not Reported,Designated,2004,5158.212849,False,False
+555512483,Chuvwi,Forest Reserve,National,Not Reported,Designated,1931,4.387338,True,False
+555512484,Ihoho,Forest Reserve,National,Not Reported,Designated,1935,4.739481,True,False
+555512485,Irenga,Forest Reserve,National,Not Reported,Designated,1935,4.666157,True,False
+555512486,Irunga,Forest Reserve,National,Not Reported,Designated,0,3.354071,True,False
+555512490,Kyejo,Forest Reserve,National,Not Reported,Designated,1956,6.511685,True,False
+555512496,Sawago,Forest Reserve,National,Not Reported,Designated,1937,8.408706,True,False
+555549299,Burunge WMA,Wildlife Management Area,National,Not Reported,Designated,2006,939.116926,True,False
+555549300,Ipole WMA,Wildlife Management Area,National,Not Reported,Designated,2006,4874.813271,True,False
+555549301,Makame WMA,Wildlife Management Area,National,Not Reported,Designated,2009,4825.956531,True,False
+555549303,Ukutu WMA,Wildlife Management Area,National,Not Reported,Designated,2010,1658.377943,True,False
+555549305,Mbarang'andu WMA,Wildlife Management Area,National,Not Reported,Designated,2010,2917.453476,True,False
+555549306,Pawaga-Idodi WMA,Wildlife Management Area,National,Not Reported,Designated,2007,2769.321954,True,False
+555549307,Uyumbu WMA,Wildlife Management Area,National,Not Reported,Designated,2006,839.820786,True,False
+555549308,Enduimet WMA,Wildlife Management Area,National,Not Reported,Designated,2007,1388.285227,True,False
+555549309,Liwale WMA,Wildlife Management Area,National,Not Reported,Designated,2009,3729.746081,True,False
+555556070,Nyamilanga Hill,Forest Reserve,National,Not Reported,Designated,1958,0.887837,True,False
+555556076,Mfulikilo,Forest Reserve,National,Not Reported,Designated,1958,0.644117,True,False
+555556078,Igoma Logala,Forest Reserve,National,Not Reported,Designated,1958,1.157042,True,False
+555556079,Kabingo,Forest Reserve,National,Not Reported,Designated,1957,4.210959,True,False
+555556080,Makonde Scarp III,Forest Reserve,National,Not Reported,Designated,0,9.491057,True,False
+555556082,Mwangilye,Forest Reserve,National,Not Reported,Designated,1953,0.866962,True,False
+555623781,Mto wa Mbu GCA,Game controlled area,National,Not Reported,Designated,0,1206.681335,True,False
+555623782,Gombe GCA,Game controlled area,National,Not Reported,Designated,0,2703.104653,True,False
+555623783,Inyonga GCA,Game controlled area,National,Not Reported,Designated,0,7933.859617,True,False
+555623784,Kitwai GCA,Game controlled area,National,Not Reported,Designated,0,4389.04169,True,False
+555623785,Lake Natron GCA,Game controlled area,National,Not Reported,Designated,0,7705.209022,True,False
+555623786,Loliondo GCA,Game controlled area,National,Not Reported,Designated,0,6180.197418,True,False
+555623788,Landanai GCA,Game controlled area,National,Not Reported,Designated,0,1288.560994,True,False
+555623790,Wembere GCA,Game controlled area,National,Not Reported,Designated,0,8788.803239,True,False
+555623791,Kilombero GCA,Game controlled area,National,Not Reported,Designated,0,5780.438373,True,False
+555623792,Simanjiro GCA,Game controlled area,National,Not Reported,Designated,0,4266.717042,True,False
+555623793,Muhuwesi GCA,Game controlled area,National,Not Reported,Designated,0,1746.821891,True,False
+555623794,Mwambesi GCA,Game controlled area,National,Not Reported,Designated,0,1076.046022,True,False
+555623795,Rungwa River GCA,Game controlled area,National,Not Reported,Designated,0,3321.012927,True,False
+555623796,Ngorongoro Conservation Area,Conservation Area,National,Not Reported,Designated,0,8250.144547,True,False
+555623798,Lake Rukwa G.R,Game Reserve,National,Not Reported,Designated,0,1975.137308,True,False
+555623799,Rungwa Mwamagembe G.R.,Game Reserve,National,Not Reported,Designated,0,8997.893769,True,False
+555623800,Swagaswaga G.R,Game Reserve,National,Not Reported,Designated,0,887.670891,True,False
+555623803,Piti O.A.(E),Game Reserve,National,Not Reported,Designated,0,2228.201334,True,False
+555623804,Monduli Juu O.A.,Open area,National,Not Reported,Designated,0,694.20255,True,False
+555623805,Burko O.A.,Open area,National,Not Reported,Designated,0,710.460962,True,False
+555623806,Ugalla Niensi O.A.,Open area,National,Not Reported,Designated,0,3259.23698,True,False
+555623809,Ruhidji/Ifinga O.A.,Open area,National,Not Reported,Designated,0,2211.401028,True,False
+555623811,Ruvuma O.A.,Open area,National,Not Reported,Designated,0,1191.214014,True,False
+555623812,Mtungwe O.A. (C),Open area,National,Not Reported,Designated,0,1525.289505,True,False
+555623813,Talamai O.A.,Open area,National,Not Reported,Designated,0,4332.37733,True,False
+555623814,Mwantisi O.A. (N) and Furua,Open area,National,Not Reported,Designated,0,1822.0488,True,False
+555623816,Piti O.A. (W),Open area,National,Not Reported,Designated,0,1068.322006,True,False
+555623818,Msuluguda O.A,Open area,National,Not Reported,Designated,0,885.964499,True,False
+555623819,Chunya O.A (E),Open area,National,Not Reported,Designated,0,1555.065192,True,False
+555623820,Chunya Lukawati O.A.,Open area,National,Not Reported,Designated,0,3310.548258,True,False
+555623822,Irkishbor O.A.,Open area,National,Not Reported,Designated,0,716.219379,True,False
+555623824,Mahenge O.A.,Open area,National,Not Reported,Designated,0,2158.297646,True,False
+555623825,Masai O.A.,Open area,National,Not Reported,Designated,0,4303.984012,True,False
+555623827,Kilwa O.A.,Open area,National,Not Reported,Designated,0,6111.972399,True,False
+555623828,Maswa Kimali,Game Reserve,National,IV,Designated,1969,1341.119179,True,False
+555623829,Wino,Forest Plantation,National,Not Reported,Designated,0,20.36787,True,False
+555623831,Usindikwe,Forest Reserve,National,Not Reported,Designated,0,4.098148,True,False
+555623832,Urumwa,Forest Reserve,National,Not Reported,Designated,0,129.498969,True,False
+555623834,Tambulu,Forest Reserve,National,Not Reported,Designated,0,50.446087,True,False
+555623837,Ruvu South,Forest Reserve,National,Not Reported,Designated,0,300.237852,True,False
+555623839,Rubare,Forest Plantation,National,Not Reported,Designated,0,4.482421,True,False
+555623842,Rubya,Forest Plantation,National,Not Reported,Designated,0,3.116051,True,False
+555623843,Mkweni Hill,Forest Reserve,National,Not Reported,Designated,0,165.216685,True,False
+555623845,Mkuti,Forest Reserve,National,Not Reported,Designated,1956,1020.779014,True,False
+555623846,Irangi Escarpment,Forest Reserve,National,Not Reported,Proposed,0,157.733323,True,False
+555623847,Igombe Dam,Forest Reserve,National,Not Reported,Designated,0,67.677588,True,False
+555623848,Mpanda North East,Forest Reserve,National,Not Reported,Designated,0,4967.250918,True,False
+555623849,North Mamiwa Kisara,Forest Reserve,National,Not Reported,Designated,0,85.935384,True,False
+555623850,Sao Hill extension,Forest Plantation,National,Not Reported,Designated,0,15.186142,True,False
+555623852,Livingstone,Forest Reserve,National,Not Reported,Designated,1940,238.806527,True,False
+555623855,Mafwomero,Forest Reserve,National,Not Reported,Designated,1954,49.57512,True,False
+555623856,Munene,Forest Plantation,National,Not Reported,Designated,0,62.482908,True,False
+555623857,Mtibwa,Forest Plantation,National,Not Reported,Designated,1944,8.951468,True,False
+555623858,Mrema Kingarussina,Forest Reserve,National,Not Reported,Designated,0,34.444999,True,False
+555623859,Mgololo,Forest Reserve,National,Not Reported,Designated,1982,216.954032,True,False
+555623860,Mchungu,Forest Reserve,National,Not Reported,Designated,1912,15.257173,True,False
+555623861,Lyambo Hill,Forest Reserve,National,Not Reported,Designated,0,211.023456,True,False
+555623871,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.437075,True,False
+555623874,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.962107,True,False
+555623882,Mangrove,Forest Reserve,National,Not Reported,Designated,0,1.470946,True,False
+555623889,Mangrove,Forest Reserve,National,Not Reported,Designated,0,1.899412,True,False
+555623896,Mangrove,Forest Reserve,National,Not Reported,Designated,0,6.871228,True,False
+555623897,Mangrove,Forest Reserve,National,Not Reported,Designated,0,7.354154,True,False
+555623908,Mangrove,Forest Reserve,National,Not Reported,Designated,0,29.171687,True,False
+555623910,Mangrove,Forest Reserve,National,Not Reported,Designated,0,1.351403,True,False
+555623912,Mangrove,Forest Reserve,National,Not Reported,Designated,0,1.188807,True,False
+555623914,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.97836,True,False
+555623917,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.556496,True,False
+555623923,Mangrove,Forest Reserve,National,Not Reported,Designated,0,27.007729,True,False
+555623930,Mangrove,Forest Reserve,National,Not Reported,Designated,0,6.132952,True,False
+555623938,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.529934,True,False
+555623951,Mangrove,Forest Reserve,National,Not Reported,Designated,0,11.284088,True,False
+555623952,Mangrove,Forest Reserve,National,Not Reported,Designated,0,34.974806,True,False
+555623978,Mangrove,Forest Reserve,National,Not Reported,Designated,0,1.091602,True,False
+555623980,Mangrove,Forest Reserve,National,Not Reported,Designated,0,4.342696,True,False
+555623984,Mangrove,Forest Reserve,National,Not Reported,Designated,0,14.07251,True,False
+555623986,Mangrove,Forest Reserve,National,Not Reported,Designated,0,6.775291,True,False
+555623987,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.387827,True,False
+555623989,Mangrove,Forest Reserve,National,Not Reported,Designated,0,3.967998,True,False
+555623990,Mangrove,Forest Reserve,National,Not Reported,Designated,0,4.869075,True,False
+555623993,Mangrove,Forest Reserve,National,Not Reported,Designated,0,8.450236,True,False
+555623994,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.470391,True,False
+555623995,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.488975,True,False
+555623996,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.180333,True,False
+555623997,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.467847,True,False
+555623999,Mangrove,Forest Reserve,National,Not Reported,Designated,0,0.300399,True,False
+555624000,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.132046,True,False
+555624009,Mangrove,Forest Reserve,National,Not Reported,Designated,0,3.949489,True,False
+555624010,Mangrove,Forest Reserve,National,Not Reported,Designated,0,6.4009,True,False
+555624012,Mangrove,Forest Reserve,National,Not Reported,Designated,0,5.662599,True,False
+555624013,Mangrove,Forest Reserve,National,Not Reported,Designated,0,7.36897,True,False
+555624014,Mangrove,Forest Reserve,National,Not Reported,Designated,0,38.136292,True,False
+555624015,Mangrove,Forest Reserve,National,Not Reported,Designated,0,73.77708,True,False
+555624034,Mangrove,Forest Reserve,National,Not Reported,Designated,0,11.188829,True,False
+555624053,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.112479,True,False
+555624055,Mangrove,Forest Reserve,National,Not Reported,Designated,0,2.704203,True,False
+555624060,North Makere,Forest Reserve,National,Not Reported,Designated,0,722.822025,True,False
+555624064,Lionja,Forest Reserve,National,Not Reported,Designated,1958,274.154649,True,False
+555624065,Kwasumba,Forest Reserve,National,Not Reported,Designated,1951,28.883593,True,False
+555624070,Kitope Hill,Forest Reserve,National,Not Reported,Designated,0,37.721205,True,False
+555624072,Kikuru,Forest Reserve,National,Not Reported,Designated,1958,72.977903,True,False
+555624073,Kikongoro,Forest Reserve,National,Not Reported,Designated,0,0.1416,True,False
+555624075,Kikale,Forest Reserve,National,Not Reported,Designated,0,11.704561,True,False
+555624082,Biharamulo,Forest Reserve,National,Not Reported,Designated,1954,1452.612656,True,False
+555624083,Maposeni,Forest Reserve,National,Not Reported,Designated,1958,31.972574,True,False
+555624087,Mayefiya,Forest Reserve,National,Not Reported,Designated,1958,1.136876,True,False
+555624088,Silupati,Forest Reserve,National,Not Reported,Designated,0,6.173783,True,False
+555624090,Matembwe,Forest Reserve,National,Not Reported,Designated,1958,1.745978,True,False
+555624092,Mwaluguru,Forest Reserve,National,Not Reported,Designated,0,24.472184,True,False
+555624093,Luiche,Forest Reserve,National,Not Reported,Designated,0,53.477343,True,False
+555624094,Songa,Forest Reserve,National,Not Reported,Designated,1954,74.247112,True,False
+555624095,Kahama dam,Forest Reserve,National,Not Reported,Designated,1963,1.424915,True,False
+555624101,North Kilimanjaro,Forest Plantation,National,Not Reported,Designated,0,80.695953,True,False
+555624103,West Kilimanjaro_ Sanya Range,Forest Plantation,National,Not Reported,Designated,0,2.226287,True,False
+555624105,Buhindi,Forest Plantation,National,Not Reported,Designated,1944,218.499,True,False
+555624107,Longuza,Forest Plantation,National,Not Reported,Designated,1954,24.419244,True,False
+555624109,Shume,Forest Plantation,National,Not Reported,Designated,0,23.589514,True,False
+555624110,Kiwira,Forest Plantation,National,Not Reported,Designated,1964,17.703696,True,False
+555624111,Kawetire,Forest Plantation,National,Not Reported,Designated,0,15.444594,True,False
+555624112,Kawetire Ipinda range,Forest Plantation,National,Not Reported,Designated,0,6.392545,True,False
+555624115,Meru,Forest Plantation,National,Not Reported,Designated,1967,77.336109,True,False
+555624116,Meru Kilinga Range,Forest Plantation,National,Not Reported,Designated,0,12.840447,True,False
+555624118,Kiamawe,Forest Reserve,National,Not Reported,Designated,1924,10.916644,True,False
+555624141,Rondo,Forest Plantation,National,Not Reported,Designated,1963,30.08468,True,False
+555637955,Minziro,Nature Forest Reserve,National,Not Reported,Designated,2019,257.197594,True,False
+555697518,Nilo,Nature Forest Reserve,National,Ib,Designated,2019,58.810268,True,True
+555697519,Mkingu,Nature Forest Reserve,National,Not Reported,Designated,2019,213.168727,True,False
+555697522,Mwambesi,Nature Forest Reserve,National,Not Reported,Designated,2019,1123.079232,True,False
+555697524,Rondo,Nature Forest Reserve,National,Not Reported,Designated,2019,116.326025,True,False
+555697526,Chome,Nature Forest Reserve,National,Not Reported,Designated,2019,141.248228,True,False
+555697527,Amani,Nature Forest Reserve,National,Ib,Designated,2019,83.481065,True,True
+555697528,Mount Rungwe,Nature Forest Reserve,National,Not Reported,Designated,2019,154.609953,True,False
+555697529,Uzunwga Scarp,Nature Forest Reserve,National,Not Reported,Designated,2019,371.650001,True,False
+555697530,Magamba,Nature Forest Reserve,National,Not Reported,Designated,2019,93.843445,True,False
+555697533,Kalambo,Nature Forest Reserve,National,Not Reported,Designated,2019,458.674508,True,False
+555721604,Uzigua,Nature Forest Reserve,National,Not Reported,Designated,2021,251.28759,True,False
+555721685,Ihombwe,Village Land Forest Reserve,National,Not Assigned,Designated,2019,95.887918,True,False
+555721686,Ulaya Kibaoni,Village Land Forest Reserve,National,Not Assigned,Designated,2019,4.320816,True,False
+555721687,Kisongwe,Village Land Forest Reserve,National,Not Assigned,Designated,2019,45.177734,True,False
+555721688,Gongwe,Village Land Forest Reserve,National,Not Assigned,Designated,2019,26.293333,True,False
+555721689,Mbamba,Village Land Forest Reserve,National,Not Assigned,Designated,2019,15.60349,True,False
+555721690,Msimba,Village Land Forest Reserve,National,Not Assigned,Designated,2019,264.357813,True,False
+555721691,Dodoma Isanga,Village Land Forest Reserve,National,Not Assigned,Designated,2019,24.915338,True,False
+555721692,Kitunduweta,Village Land Forest Reserve,National,Not Assigned,Designated,2019,20.061807,True,False
+555721693,Kigunga,Village Land Forest Reserve,National,Not Assigned,Designated,2019,10.117669,True,False
+555721694,Mvumi,Village Land Forest Reserve,National,Not Assigned,Designated,2019,7.206974,True,False
+555721695,Misengele,Village Land Forest Reserve,National,Not Assigned,Designated,2019,42.051183,True,False
+555721696,Tununguo,Village Land Forest Reserve,National,Not Assigned,Designated,2019,20.126867,True,False
+555721697,Lulongwe,Village Land Forest Reserve,National,Not Assigned,Designated,2019,27.415355,True,False
+555721698,Mlilingwa,Village Land Forest Reserve,National,Not Assigned,Designated,2019,25.546445,True,False
+555721699,Msongozi,Village Land Forest Reserve,National,Not Assigned,Designated,2019,46.765683,True,False
+555721700,Unone,Village Land Forest Reserve,National,Not Assigned,Designated,2019,29.37699,True,False
+555721701,Rudewa,Village Land Forest Reserve,National,Not Assigned,Designated,2019,22.716939,True,False
+555721703,Zombo,Village Land Forest Reserve,National,Not Assigned,Designated,2019,10.211695,True,False
+555721704,Nyali,Village Land Forest Reserve,National,Not Assigned,Designated,2019,56.363463,True,False
+555721705,Mhenda,Village Land Forest Reserve,National,Not Assigned,Designated,2019,66.916771,True,False
+555721706,Ulaya Mbuyuni,Village Land Forest Reserve,National,Not Assigned,Designated,2019,28.339884,True,False
+555721707,Sewe Kipera,Village Land Forest Reserve,National,Not Assigned,Designated,2019,84.402761,True,False
+555721708,Diguzi,Village Land Forest Reserve,National,Not Assigned,Designated,2019,25.136564,True,False
+555721709,Madizini,Village Land Forest Reserve,National,Not Assigned,Designated,2019,5.711879,True,False
+555721710,Kisanga,Village Land Forest Reserve,National,Not Assigned,Designated,2019,105.463798,True,False
+555721711,Matuli,Village Land Forest Reserve,National,Not Assigned,Designated,2019,15.670965,True,False
+555721712,Chabima,Village Land Forest Reserve,National,Not Assigned,Designated,2019,96.585984,True,False
+555721713,Maharaka,Village Land Forest Reserve,National,Not Assigned,Designated,2019,51.60678,True,False
+555721714,Kihondo,Village Land Forest Reserve,National,Not Assigned,Designated,2019,21.862007,True,False
+555756497,Kigosi National Park,National Park,National,Not Reported,Designated,2019,9266.834322,True,True
+555756499,Nyerere National Park,National Park,National,Not Reported,Designated,2019,30910.832601,True,True
+555756502,Burigi-Chato National Park,National Park,National,Not Reported,Designated,2019,4706.276586,True,True
